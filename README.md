@@ -1,6 +1,6 @@
 # Rossmansour.github.io
 
-My portfolio site: https://rossmansour.github.io
+Portfolio site of Firas (Ross) Mansour, software engineering student: https://rossmansour.github.io
 
 Plain HTML and CSS, no frameworks and no JavaScript.
 
