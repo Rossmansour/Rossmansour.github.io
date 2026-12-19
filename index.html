@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rossmansour · Dealership software</title>
+  <meta name="description" content="Dealership manager who builds software. Creator of DealerDomus, a full dealership management system, plus Python and JavaScript projects for automotive retail.">
+  <meta property="og:title" content="Rossmansour · Dealership software">
+  <meta property="og:description" content="Creator of DealerDomus, a full dealership management system: CRM, deal desk, inventory, service, parts, accounting and reporting.">
+  <meta property="og:image" content="https://rossmansour.github.io/assets/sales-pipeline.webp">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6feb'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3ERM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Theme switch: pure CSS. Checking the box flips light/dark from the system default. -->
+  <input type="checkbox" id="theme" class="theme-input" aria-label="Switch light or dark theme">
+
+  <div class="page">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav">
+      <a class="brand" href="#top" aria-label="Home"><span class="brand-mark">RM</span>Rossmansour</a>
+      <nav aria-label="Main">
+        <a href="#dealerdomus">DealerDomus</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <label for="theme" class="theme-toggle" title="Switch theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+      </label>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" id="top">
+        <p class="eyebrow">Dealership manager · Software builder</p>
+        <h1>I run car dealerships.<br><span class="accent">Then I build the software they run on.</span></h1>
+        <p class="lead">
+          I know the sales floor, the F&amp;I office, the service drive and the accounting office from the inside.
+          So I built <strong>DealerDomus</strong>, a full dealership management system that connects all of them,
+          plus smaller tools for the data problems dealers deal with every day.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#dealerdomus">See DealerDomus</a>
+          <a class="btn" href="https://dealership-crm-swr2.onrender.com/site/" target="_blank" rel="noopener">Live demo ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/Rossmansour" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+
+        <dl class="stats" aria-label="DealerDomus by the numbers">
+          <div><dt>Lines of code</dt><dd>68K</dd></div>
+          <div><dt>Automated tests</dt><dd>370+</dd></div>
+          <div><dt>API endpoints</dt><dd>360</dd></div>
+          <div><dt>Connected modules</dt><dd>8</dd></div>
+        </dl>
+      </section>
+
+      <!-- DealerDomus -->
+      <section class="section" id="dealerdomus" aria-labelledby="dd-title">
+        <div class="section-head">
+          <p class="eyebrow">Featured project</p>
+          <h2 id="dd-title">DealerDomus</h2>
+          <p class="section-lead">
+            A dealership management system built by a dealership manager. It covers the whole store in eight modules
+            that share one login and one set of data, so a deal desked in sales shows up in F&amp;I, posts itself to the
+            books, and lands in the GM's reports without anyone re-keying it.
+          </p>
+        </div>
+
+        <figure class="shot shot-main">
+          <img src="assets/sales-pipeline.webp" width="1400" height="875" alt="DealerDomus sales pipeline board with leads grouped by stage, from new lead to delivered.">
+          <figcaption>Sales pipeline: every lead from first contact to delivery.</figcaption>
+        </figure>
+
+        <ul class="modules" aria-label="Modules">
+          <li><h3>CRM</h3><p>Pipeline, customer pages, two-way texting and calls, round-robin assignment, response-time tracking.</p></li>
+          <li><h3>Desk</h3><p>Price, trades, rebates, taxes and fees, F&amp;I products, real amortized payments, recap and commissions.</p></li>
+          <li><h3>Inventory</h3><p>Stock, appraisals with VIN decode, and live market pricing against similar cars nearby.</p></li>
+          <li><h3>Recon</h3><p>Every car through each reconditioning step, with time goals, approvals and days to frontline.</p></li>
+          <li><h3>Service</h3><p>Repair orders, appointments, technician time and customer service history.</p></li>
+          <li><h3>Parts</h3><p>Stock and bins, parts on ROs, counter tickets, special orders and low-stock reorder.</p></li>
+          <li><h3>Accounting</h3><p>Double-entry books that post themselves from deals, ROs and parts, through month-end close.</p></li>
+          <li><h3>Insight</h3><p>The GM's store overview, F&amp;I and sales reports, and a live heartbeat of the sales floor.</p></li>
+        </ul>
+
+        <div class="gallery" role="region" aria-label="DealerDomus screenshots, scroll sideways" tabindex="0">
+          <figure class="shot">
+            <img src="assets/deal-desk.webp" width="1400" height="875" loading="lazy" alt="Deal desk with price, trade, taxes and fees, F&amp;I products and payment.">
+            <figcaption>Deal desk: every line itemized, payment calculated live.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/market-pricing.webp" width="1400" height="875" loading="lazy" alt="Inventory market pricing table showing each car's percent of market and rank.">
+            <figcaption>Market pricing: each car's % of market and rank nearby.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/customer-page.webp" width="1400" height="875" loading="lazy" alt="Customer page with calls, texts, notes, trades and deals in one place.">
+            <figcaption>One page per customer: calls, texts, trades and deals.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/accounting.webp" width="1400" height="875" loading="lazy" alt="Accounting overview with general ledger totals by department.">
+            <figcaption>Accounting: a double-entry ledger that posts itself.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/insight-store-overview.webp" width="1400" height="875" loading="lazy" alt="Insight store overview for the general manager.">
+            <figcaption>Insight: the GM's whole store on one screen.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/recon.webp" width="1400" height="875" loading="lazy" alt="Reconditioning board showing cars by recon stage.">
+            <figcaption>Recon: every car through each step to frontline.</figcaption>
+          </figure>
+        </div>
+        <p class="hint">Scroll sideways for more screens →</p>
+
+        <div class="split">
+          <div class="card">
+            <h3>Under the hood</h3>
+            <ul class="checks">
+              <li>Node.js and Express API with PostgreSQL, about 360 endpoints</li>
+              <li>Role-based permissions for sales, F&amp;I, service, parts, accounting and the GM</li>
+              <li>Integrations: market listing data, NHTSA VIN decode, texting and calls</li>
+              <li>Sales tax by state, county and city from the buyer's ZIP code</li>
+              <li>370+ automated tests; deployed on Render</li>
+            </ul>
+          </div>
+          <div class="card card-accent">
+            <h3>See it for yourself</h3>
+            <p>All screenshots use demo data only, no real customers.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://dealership-crm-swr2.onrender.com/site/" target="_blank" rel="noopener">Live demo ↗</a>
+              <a class="btn" href="https://github.com/Rossmansour/DealerDomus-Showcase" target="_blank" rel="noopener">Walkthrough video ↗</a>
+              <a class="btn btn-ghost" href="https://github.com/Rossmansour/Dealership-CRM" target="_blank" rel="noopener">Source code ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-head">
+          <p class="eyebrow">More projects</p>
+          <h2 id="projects-title">Smaller tools, real dealer problems</h2>
+        </div>
+
+        <div class="projects">
+          <article class="project">
+            <div class="project-top">
+              <span class="tag tag-py">Python</span>
+              <h3>dealer-lead-parser</h3>
+              <p>
+                Internet leads reach dealers as ADF/XML buried in emails, with names in ALL CAPS, phones in every format and
+                the same shopper on three sites. This tool reads the leads, cleans them up, flags duplicates and bad data,
+                and outputs JSON or CSV a CRM can use.
+              </p>
+              <ul class="tags"><li>Standard library only</li><li>37 tests</li><li>CLI</li><li>GitHub Actions</li></ul>
+            </div>
+            <pre class="code" aria-label="Example command and output"><code><span class="c-prompt">$</span> lead-parser leads.xml --format csv
+first,last,phone,model,warnings
+Carlos,Rivera,+16505550199,RAV4,
+Carlos,Rivera,+16505550199,RAV4,<span class="c-warn">Possible duplicate</span>
+Jane,Doe,+14085550142,CX-5,</code></pre>
+            <a class="project-link" href="https://github.com/Rossmansour/dealer-lead-parser" target="_blank" rel="noopener">View code ↗</a>
+          </article>
+
+          <article class="project">
+            <div class="project-top">
+              <span class="tag tag-js">JavaScript</span>
+              <h3>vin-decoder-api</h3>
+              <p>
+                A REST API that checks a VIN offline first (format, check digit, model year), then decodes it with NHTSA's
+                vehicle database. Bad VINs never leave the server, results are cached, and up to 50 VINs decode in one call.
+              </p>
+              <ul class="tags"><li>Node.js</li><li>Express</li><li>19 tests</li><li>Rate limiting</li></ul>
+            </div>
+            <pre class="code" aria-label="Example request and response"><code><span class="c-prompt">GET</span> /api/vin/1HGCM82633A004352
+{
+  <span class="c-key">"valid"</span>: <span class="c-val">true</span>,
+  <span class="c-key">"vehicle"</span>: { <span class="c-key">"year"</span>: <span class="c-val">2003</span>, <span class="c-key">"make"</span>: <span class="c-str">"HONDA"</span>,
+               <span class="c-key">"model"</span>: <span class="c-str">"Accord"</span> },
+  <span class="c-key">"cached"</span>: <span class="c-val">false</span>
+}</code></pre>
+            <a class="project-link" href="https://github.com/Rossmansour/vin-decoder-api" target="_blank" rel="noopener">View code ↗</a>
+          </article>
+
+          <article class="project project-wide">
+            <div class="project-top">
+              <span class="tag tag-css">HTML &amp; CSS</span>
+              <h3>This website</h3>
+              <p>
+                Plain HTML and CSS, no frameworks and no JavaScript. Responsive from phone to desktop, light and dark themes
+                (the switch is a CSS-only checkbox using <code>:has()</code>), scroll-snap gallery, and accessible focus
+                states and contrast.
+              </p>
+            </div>
+            <a class="project-link" href="https://github.com/Rossmansour/Rossmansour.github.io" target="_blank" rel="noopener">View code ↗</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="about">
+          <div>
+            <p class="eyebrow">About</p>
+            <h2 id="about-title">From the sales floor to the code</h2>
+            <p>
+              My career is in automotive retail: running sales teams, desking deals, managing inventory and working with
+              every department in the store. I kept seeing the same gaps: leads that slip through the cracks, appraisals
+              priced on gut feel, gross you can't see until accounting books the deal, and a GM who needs six systems to
+              answer one question.
+            </p>
+            <p>
+              So I started building the tools myself. I'm looking for a role where I can bring both sides together:
+              software, solutions engineering, implementation or product work in automotive technology.
+            </p>
+          </div>
+          <div class="skills">
+            <div><h3>Languages</h3><ul class="tags"><li>JavaScript</li><li>Python</li><li>SQL</li><li>HTML</li><li>CSS</li></ul></div>
+            <div><h3>Back end</h3><ul class="tags"><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>REST APIs</li></ul></div>
+            <div><h3>Practices</h3><ul class="tags"><li>Automated testing</li><li>Git &amp; GitHub</li><li>CI with GitHub Actions</li><li>Deploying on Render</li></ul></div>
+            <div><h3>Dealership</h3><ul class="tags"><li>Desking &amp; F&amp;I</li><li>Inventory pricing</li><li>Lead handling (ADF)</li><li>Dealer accounting</li><li>Service &amp; parts</li></ul></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Let's talk</h2>
+        <p>Open to roles in software, solutions engineering and automotive technology. Happy to walk through DealerDomus and its code.</p>
+        <div class="actions actions-center">
+          <a class="btn btn-primary" href="https://github.com/Rossmansour" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn" href="https://dealership-crm-swr2.onrender.com/site/" target="_blank" rel="noopener">Try the live demo ↗</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Rossmansour · Built with plain HTML and CSS · <a href="#top">Back to top ↑</a></p>
+    </footer>
+  </div>
+</body>
+</html>
